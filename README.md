@@ -12,3 +12,6 @@ Email: trimedio@iu.edu
 
 3. Jonah Longfield
 Email: jonlongf@iu.edu
+
+4. Antonio Lee
+Email: al47@iu.edu
