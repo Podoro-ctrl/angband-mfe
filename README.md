@@ -9,3 +9,6 @@ Phone: 8128030716
 
 2. Ty Rimedio
 Email: trimedio@iu.edu
+
+3. Jonah Longfield
+Email: jonlongf@iu.edu
