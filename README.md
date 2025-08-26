@@ -17,7 +17,4 @@ Email: jonlongf@iu.edu
 Email: al47@iu.edu
 
 5. Siang Lian
-
 Email: liansia@iu.edu
-
-Phone: (317) 743-6041
