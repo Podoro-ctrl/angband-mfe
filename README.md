@@ -7,6 +7,7 @@ Team Goals:
 - What practices best protect the integrity & security of the project from external security threats?
 - How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
 - How should you design the coding framework for scalability and the future?
+- How do you design and implement a CI/CD pipeline that automates code merges, builds, deployments, and test harness execution to ensure reliable and efficient software delivery?
 
 5 skills
 - Communication
@@ -22,6 +23,21 @@ Team Members:
 Email: al47@iu.edu  
 Phone: 317-771-9380
 
+Experience:  
+Programming Languages: JAVA, C, Python  
+Technologies: IntelliJ, VSCode and Studio, Unity, React  
+Projects:  
+Game Engine Porting - Replicated a game in another engine as accurately as possible  
+Code Base Expansion - took a pre-existing github repo and expanded upon it  
+Text to Backend Logging AI model - Worked as a team in Hackathon to create a automatic logging system using human speech patterns  
+Roguelike Dungeon Game - implemented complex ideas such as enemy AI, procedural generation, grid based combat system  
+Year: Junior  
+Career interest: Game Studio Software Engineer  
+Personal Interest: Music, Games, right now really anything audio  
+Movie: Shutter Island. Its a movie I'd recommend to anyone if you like thriller  
+Weakness: I get distracted pretty easily nowadays and can lead to some frustration  
+Strengths: I get everything done by deadline regardless of the task
+
 2. Siang Lian  
 Email: liansia@iu.edu  
 Phone: 317-743-6041
@@ -30,9 +46,27 @@ Phone: 317-743-6041
 Email: jonlongf@iu.edu  
 Phone: 219-776-2530
 
+Experience: B351, B355, B365, B455  
+Year: Senior  
+
+I am studying CS with minors in Informatics and Arabic. I hope to one day work in autonomous robotics or theme park engineering. Outside of school, I enjoy reading, going on hikes, and taking care of my two cats, Sheldon and Ajax.  
+
+I would recommend James Cameron's Avatar. It's a beautiful movie and a great reminder to value the natural world.  
+
+My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
+
 4. Ty Rimedio  
 Email: trimedio@iu.edu  
 Phone: 317-640-1148
+
+Experience: B351, C212, C241, B365  
+Year: Senior  
+
+I am studying CS and I one day hope to work in either AI development or mobile app development. Outside of class, I enjoy working out and going on runs.  
+
+My greatest strength is attention to detail and also communication. My most impactful weakness is that I focus too much on perfection.  
+
+One book I would recommend people read is Tuesdays with Morrie as it is very touching and has a great message.  
 
 Team Experience:  
 
