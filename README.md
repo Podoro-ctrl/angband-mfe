@@ -8,14 +8,21 @@ Team Goals:
 - How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
 - How should you design the coding framework for scalability and the future?
 - How do you design and implement a CI/CD pipeline that automates code merges, builds, deployments, and test harness execution to ensure reliable and efficient software delivery?
+- How do you write good test scenarios to maintain a quality and bug-free coding environment?
 
 5 skills
 - Communication
 - Organization
+- Managing Workflow
+- Virtualization and Containerization
+- Security
 
 5 explanations
 - Configuration Management
+- Virtualization
 - Data Networking
+- CI/CD
+- Security
 
 Team Members:
 
@@ -41,6 +48,15 @@ Strengths: I get everything done by deadline regardless of the task
 2. Siang Lian  
 Email: liansia@iu.edu  
 Phone: 317-743-6041
+
+Experience: A290, C212, C242, C291, C343  
+Year: Junior
+
+I am studying CS with the hopes that I will one day work in web development or game development. In my own personal time, I like to read, watch shows/movies, and play games.  
+
+I would recommend the Lord of the Rings trilogy, specifically the director's cut. I'm not recommending the books because I haven't read them yet, otherwise I probably would. The films were beautiful and grand, with loveable characters.  
+
+My greatest strength is the ability to adapt to anything coming my way. My greatest weakness is the fact that I am lazy to a dangerous degree.
 
 3. Jonah Longfield  
 Email: jonlongf@iu.edu  
@@ -78,11 +94,13 @@ Jonah Longfield | CSCI-B 455 | Fall 2024: This was a solo project in which I per
 
 Jonah Longfield | CSCI-B 351 | Fall 2024: I completed this project with two other students. We engineered three AI models (a multi-layer perceptron, convolutional neural network, and LeNet) and compared their performance on identification of the MNIST dataset.
 
-Ty Rimedio | CSCI-B351 | Spring 2025 | I completed this assignment with two other students. We developed a multi-robot pathfinding simulation using Python and Pygame, implementing the A* algorithm for optimal path generation.
+Ty Rimedio | CSCI-B 351 | Spring 2025 | I completed this assignment with two other students. We developed a multi-robot pathfinding simulation using Python and Pygame, implementing the A* algorithm for optimal path generation.
 
-Ty Rimedio | CSCI-C212 | Fall 2024 | I completed this assignment as an end of the year project. I developed a Java-based image processing application with Swing GUI featuring multiple image transformation capabilities including grayscale conversion, color manipulation, rotation, mirroring, and pixelation effects
+Ty Rimedio | CSCI-C 212 | Fall 2024 | I completed this assignment as an end of the year project. I developed a Java-based image processing application with Swing GUI featuring multiple image transformation capabilities including grayscale conversion, color manipulation, rotation, mirroring, and pixelation effects
 
 Ty Rimedio | Personal Project | Developed Momentum, an AI-powered fitness and nutrition coaching iOS application using Swift and SwiftUI. Implemented features for comprehensive workout and nutrition tracking, including exercise logging (sets, reps, weight), food search via USDA API integration, macronutrient monitoring, and saved meal management.
+
+Siang Lian | CSCI-A 290 | This was a solo project where I developed a dynamic website capable of being edited by the end user for customizability using php and databases.
 
 Team Communication Mechanism:
 
