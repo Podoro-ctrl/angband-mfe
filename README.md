@@ -6,6 +6,7 @@ Team Goals:
 5 questions
 - What practices best protect the integrity & security of the project from external security threats?
 - How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
+- How should you design the coding framework for scalability and the future?
 
 5 skills
 - Communication
@@ -17,7 +18,7 @@ Team Goals:
 
 Team Members:
 
-1. Antonion Lee  
+1. Antonio Lee  
 Email: al47@iu.edu  
 Phone: 317-771-9380
 
