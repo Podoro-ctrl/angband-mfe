@@ -7,11 +7,13 @@ Team Goals:
 - What practices best protect the integrity & security of the project from external security threats?
 - How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
 - How should you design the coding framework for scalability and the future?
+- How do you design and implement a CI/CD pipeline that automates code merges, builds, deployments, and test harness execution to ensure reliable and efficient software delivery?
 
 5 skills
 - Communication
 - Organization
 - Managing Workflow
+- Virtualization and Containerization
 
 5 explanations
 - Configuration Management
