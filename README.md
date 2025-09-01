@@ -6,23 +6,42 @@ Team Goals:
 5 questions
 - What practices best protect the integrity & security of the project from external security threats?
 - How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
+- How should you design the coding framework for scalability and the future?
+- How do you design and implement a CI/CD pipeline that automates code merges, builds, deployments, and test harness execution to ensure reliable and efficient software delivery?
 
 5 skills
 - Communication
 - Organization
+- Managing Workflow
+- Virtualization and Containerization
 
 5 explanations
 - Configuration Management
 - Data Networking
+- CI/CD
 
 Team Members:
 1. Aditya Dhumal
 Email: addhumal@iu.edu
 Phone: 812-803-0716
 
-2. Antonion Lee
+2. Antonio Lee
 Email: al47@iu.edu
 Phone: 317-771-9380
+
+Experience: 
+Programming Languages: JAVA, C, Python
+Technologies: IntelliJ, VSCode and Studio, Unity, React
+Projects: Game Engine Porting - Replicated a game in another engine as accurately as possible
+          Code Base Expansion - took a pre-existing github repo and expanded upon it
+          Text to Backend Logging AI model - Worked as a team in Hackathon to create a automatic logging system using human speech patterns
+          Roguelike Dungeon Game - implemented complex ideas such as enemy AI, procedural generation, grid based combat system
+Year: Junior
+Career interest: Game Studio Software Engineer
+Personal Interest: Music, Games, right now really anything audio
+Movie: Shutter Island. Its a movie I'd recommend to anyone if you like thriller
+Weakness: I get distracted pretty easily nowadays and can lead to some frustration
+Strengths: I get everything done by deadline regardless of the task
 
 3. Siang Lian
 Email: liansia@iu.edu
@@ -42,7 +61,7 @@ I would recommend James Cameron's Avatar. It's a beautiful movie and a great rem
 My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
 
 5. Ty Rimedio
-Email: trimedio@iu.edu
+Email: trimedio@iu.edu  
 Phone: 317-640-1148
 
 Experience: B351, C212, C241, B365
