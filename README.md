@@ -42,7 +42,7 @@ I would recommend James Cameron's Avatar. It's a beautiful movie and a great rem
 My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
 
 5. Ty Rimedio
-Email: trimedio@iu.edu
+Email: trimedio@iu.edu  
 Phone: 317-640-1148
 
 Experience: B351, C212, C241, B365
