@@ -1,68 +1,75 @@
-TEAM 20 Readme
-
-Team:
-
-1. Aditya Dhumal 
-Email: addhumal@iu.edu
-Phone: 8128030716
-
-
-2. Ty Rimedio
-Email: trimedio@iu.edu
-
-3. Jonah Longfield
-Email: jonlongf@iu.edu
-
-4. Antonio Lee
-Email: al47@iu.edu
-
-5. Siang Lian
-Email: liansia@iu.edu
-
-
-## Team Statement
-Team Name: Team 20
+Team Statement
+Team Name: Team 20 | ???
 
 Team Goals:
-- 5 questions
-- 5 skills
-- 5 explanations
 
-Team Members: 
+5 questions
+- What practices best protect the integrity & security of the project from external security threats?
+- How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
+
+5 skills
+- Communication
+- Organization
+
+5 explanations
+- Configuration Management
+- Data Networking
+
+Team Members:
+1. Aditya Dhumal
+Email: addhumal@iu.edu
+Phone: 812-803-0716
+
+2. Antonion Lee
+Email: al47@iu.edu
+Phone: 317-771-9380
+
+3. Siang Lian
+Email: liansia@iu.edu
+Phone: 317-743-6041
+
+4. Jonah Longfield
+Email: jonlongf@iu.edu
+Phone: 219-776-2530
+
+Experience: B351, B355, B365, B455
+Year: Senior
+
+I am studying CS with minors in Informatics and Arabic. I hope to one day work in autonomous robotics or theme park engineering. Outside of school, I enjoy reading, going on hikes, and taking care of my two cats, Sheldon and Ajax.
+
+I would recommend James Cameron's Avatar. It's a beautiful movie and a great reminder to value the natural world. 
+
+My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
+
+5. Ty Rimedio
+Email: trimedio@iu.edu
+Phone: 317-640-1148
 
 Team Experience:
-- Programming languages
-- Technologies
-- Previous projects
+
+Programming languages: C, Java, Python, R, HTML/CSS
+Technologies: VSCode, IntelliJ
+Previous projects:
+
+Jonah Longfield | CSCI-B 455 | Fall 2024: This was a solo project in which I performed principal component analysis, k-Means, and Gaussian Mixture Model algorithms on the AT&T face dataset to determine distinguishing features; I then trained a naive Bayes classifier model to identify individuals from the dataset.
+
+Jonah Longfield | CSCI-B 351 | Fall 2024: I completed this project with two other students. We engineered three AI models (a multi-layer perceptron, convolutional neural network, and LeNet) and compared their performance on identification of the MNIST dataset.
 
 Team Communication Mechanism:
-- How, when, and where will the team meet and with what frequency?
-- How will the team share information?
-- How will the team know who is working on what?
-- Where will the team store information abut the team and the project?
+
+How, when, and where will the team meet and with what frequency?
+We will meet 3 times a week. Two of the meetings will be in-person on Mondays and Wednesdays at 6:45pm, immediately following lecture. The third meeting will be on Zoom on Fridays at TBD.
+
+How will the team share information?
+We will communicate updates during our meetings. If anything urgent needs discussed or updated in between them, we will communicate over text via our group chat.
+
+How will the team know who is working on what?
+When starting an assignment, we will discuss a breakdown of responsibilities during one of our meetings. We will make adjustments as needed via text or during future meetings until the assignment is complete.
+
+Where will the team store information abut the team and the project?
+We will create a shared folder in Microsoft OneDrive.
 
 Team Decision Process:
-- How will the team make decisions? Provide details so for instance if by majority vote, how will the vote be defined, when will the vote happen and how will it be recorded? Etc.
+We will allow each team member the opportunity to discuss their stance, then determine the best course of action by a majority vote. The vote will happen during one of our meetings and the reasons for/against will be recorded, as well as the final breakdown (ex. 3-2, 4-1, 5-0).
 
-Team Contact:
-- How does an external party communicate with the team?
-
-
-Name: Ty Rimedio  
-Contact: 3176401148  
-Experience: 
-- Python, Java, C, Swift
-- VSCode, IntelliJ, VIM
-- Project 1: AI-powered fitness and nutrition coaching iOS application using Swift and SwiftUI.
-- Project 2: Java-based image processing application with Swing GUI featuring multiple image transformation capabilities including
-grayscale conversion, color manipulation, rotation, mirroring, and pixelation effects
-- Project 3: Multi-robot pathfinding simulation using Python and Pygame, implementing the A* algorithm for optimal path generation  
-Class Year: Senior  
-Career Interests:  
-- AI and Mobile App Development  
-Personal Interests & Hobbies: Working out and running  
-- Movie or book I would recommend: Tuesdays with Morrie  
-- Member's most impactful weakness: Focusing too much on perfection  
-- Member's biggest strength: Attention to detail & communication  
-
-
+Team Contact: An external party may email any member of the team. Team members are expected to share any such emails with the rest of the team as soon as possible.
