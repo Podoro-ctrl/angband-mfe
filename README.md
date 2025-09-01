@@ -52,11 +52,11 @@ Phone: 317-743-6041
 **Experience:** A290, C212, C242, C291, C343  
 **Year:** Junior
 
->I am studying CS with the hopes that I will one day work in web development or game development. In my own personal time, I like to read, watch shows/movies, and play games.  
->
->I would recommend the Lord of the Rings trilogy, specifically the director's cut. I'm not recommending the books because I haven't read them yet, otherwise I probably would. The films were beautiful and grand, with loveable characters.  
->
->My greatest strength is the ability to adapt to anything coming my way. My greatest weakness is the fact that I am lazy to a dangerous degree.
+I am studying CS with the hopes that I will one day work in web development or game development. In my own personal time, I like to read, watch shows/movies, and play games.  
+
+I would recommend the Lord of the Rings trilogy, specifically the director's cut. I'm not recommending the books because I haven't read them yet, otherwise I probably would. The films were beautiful and grand, with loveable characters.  
+
+My greatest strength is the ability to adapt to anything coming my way. My greatest weakness is the fact that I am lazy to a dangerous degree.
 
 3. Jonah Longfield  
 Email: jonlongf@iu.edu  
@@ -65,11 +65,11 @@ Phone: 219-776-2530
 **Experience:** B351, B355, B365, B455  
 **Year:** Senior  
 
->I am studying CS with minors in Informatics and Arabic. I hope to one day work in autonomous robotics or theme park engineering. Outside of school, I enjoy reading, going on hikes, and taking care of my two cats, Sheldon and Ajax.  
->
->I would recommend James Cameron's Avatar. It's a beautiful movie and a great reminder to value the natural world.  
->
->My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
+I am studying CS with minors in Informatics and Arabic. I hope to one day work in autonomous robotics or theme park engineering. Outside of school, I enjoy reading, going on hikes, and taking care of my two cats, Sheldon and Ajax.  
+
+I would recommend James Cameron's Avatar. It's a beautiful movie and a great reminder to value the natural world.  
+
+My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
 
 4. Ty Rimedio  
 Email: trimedio@iu.edu  
@@ -78,11 +78,11 @@ Phone: 317-640-1148
 **Experience:** B351, C212, C241, B365  
 **Year:** Senior  
 
->I am studying CS and I one day hope to work in either AI development or mobile app development. Outside of class, I enjoy working out and going on runs.  
->
->My greatest strength is attention to detail and also communication. My most impactful weakness is that I focus too much on perfection.  
->
->One book I would recommend people read is Tuesdays with Morrie as it is very touching and has a great message.  
+I am studying CS and I one day hope to work in either AI development or mobile app development. Outside of class, I enjoy working out and going on runs.  
+
+My greatest strength is attention to detail and also communication. My most impactful weakness is that I focus too much on perfection.  
+
+One book I would recommend people read is Tuesdays with Morrie as it is very touching and has a great message.  
 
 ### Team Experience:  
 
