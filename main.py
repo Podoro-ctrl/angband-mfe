@@ -1,13 +1,19 @@
 from parse_monsters import load_monsters
 
-mons = load_monsters("Desktop/P465/MFE/monster.txt")
-print(f"Loaded {len(mons)} monsters.")
-# show one
+def pick_monster():
+    bases = []
+    for monster in monsters:
+        if (monster.base not in bases):
+            bases.append(monster.base)
 
-# mons[0] is player, N/A
-x = mons[1]
+print("Welcome to the Monster File Editor! To continue, please choose a monster base.")
+# now we have a list of bases, which we will display for screen 1
+for base in bases:
+    print(base)
 
-print(x.name, x.base, x.depth, x.rarity, x.speed, x.hit_points, x.exp)
-print(x.flags)
-print([ (b.method, b.effect, b.dice) for b in x.blows ])
-print(x.description[:120] + "...")
+def main():
+    monsters = load_monsters("monster.txt")
+    monsters = monsters[1:]
+    
+if __name__ == "__main__":
+    main()
