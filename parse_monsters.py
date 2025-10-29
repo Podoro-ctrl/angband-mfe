@@ -1,8 +1,10 @@
+# Import relevant libraries.
 import re
 from pathlib import Path
 from typing import List
 from models import Monster, Blow
 
+#---------------------HELPER FUNCTIONS FOR DATA PARSING-----------------------------#
 def split_flags(payload: str) -> List[str]:
     return [f.strip() for f in re.split(r"\|", payload) if f.strip()]
 
@@ -46,6 +48,7 @@ def parse_B(line: str):
         return Blow(method=parts[1], effect=parts[2], dice=parts[3])
     return None
 
+#-----------------------------LOAD MONSTERS---------------------------------#
 def load_monsters(path: str) -> List[Monster]:
     text = Path(path).read_text(encoding="utf-8")
     blocks = re.split(r"\n\s*\n", text.strip())
@@ -118,7 +121,6 @@ def load_monsters(path: str) -> List[Monster]:
                 desc_parts.append(ln.split(":", 1)[1].strip())
                 continue
 
-            # ----- old-style tags -----
             if ln.startswith("N:"):
                 m.name = ln.split(":", 1)[1].strip(); continue
             if ln.startswith("G:"):

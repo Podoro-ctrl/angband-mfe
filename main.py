@@ -5,6 +5,8 @@ from models import Monster, Blow
 from typing import List, Dict, Any
 from pathlib import Path
 
+# Input: list of monsters
+# Output: prints a list of monster bases then returns that list
 def display_bases(monsters):
     bases = []
     for monster in monsters:
@@ -12,12 +14,15 @@ def display_bases(monsters):
             bases.append(monster.base)
 
     print("Welcome to the Monster File Editor! To continue, please choose a monster base.")
-    # now we have a list of bases, which we will display for screen 1
+    # Now we have a list of bases, which we will display for screen 1.
     for base in bases:
         print(base)
     
     return bases
         
+# Input: the list of bases
+# Output: none
+# Note: the user is prompted to select a base until they choose a valid option
 def pick_base(bases):
     base = input("Please select a base: ")
     if (base in bases): 
@@ -26,12 +31,17 @@ def pick_base(bases):
         print("Invalid entry. Please provide one of the names above.")
         return pick_base(bases)
 
+# Input: the user's chosen base and the list of monsters
+# Output: none, but the list of monster names is printed
 def display_monsters(base, monsters):
     print("Please select a specific monster to edit.")
     for monster in monsters:
         if (monster.base == base):
             print(monster.name)
 
+# Input: the list of monsters
+# Output: none
+# Note: the user is prompted to choose a monster until they input a valid name
 def pick_monster(monsters):
     # Create a list of valid monster names.
     names = []
