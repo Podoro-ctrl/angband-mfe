@@ -1,6 +1,9 @@
+from export_utils import continue_or_save_screen
+from save_flow import save_monsters_flow
 from parse_monsters import load_monsters
 from models import Monster, Blow
 from typing import List, Dict, Any
+from pathlib import Path
 
 def display_bases(monsters):
     bases = []
@@ -233,6 +236,51 @@ def edit_monster_flow(monster: Monster):
             break
         update_field(monster, field)
 #------screen 3 & 4------#
+
+def interactive_menu_loop(monsters, selected):
+    # Screen 5 loop + Screens 6-7 and "edit another" behavior
+
+    while True:
+        action = continue_or_save_screen(selected.name)
+
+        if action == "quit":
+            print("Exiting without saving.")
+            break
+
+        if action == "save":
+            saved_ok = save_monsters_flow(monsters)
+            if saved_ok:
+                print("Goodbye.")
+                break
+            else:
+                print("Save canceled. Returning to menu.")
+                continue
+
+        if action == "edit":
+            # rerun Screens 1-4 inline, exactly like the top of main
+
+            bases = display_bases(monsters)
+            
+            base = pick_base(bases)
+            
+            display_monsters(base, monsters)
+            
+            monster = pick_monster(monsters)
+
+            selected = next((m for m in monsters if m.name == monster), None)
+            if not selected:
+                print("Error: selected monster object not found. Exiting.")
+                # can't continue editing this round, drop back to Screen 5 loop
+                continue
+
+            edit_monster_flow(selected)
+            print("Finished editing session for:", selected.name)
+
+            # loop back to Screen 5 again
+            continue
+
+        print("Unknown choice. Exiting.")
+        break
         
 def main():
     # Load in the monsters from Angband's monster.txt file.
@@ -262,7 +310,9 @@ def main():
 
     # After edits, return control to main loop
     print("Finished editing session for:", selected.name)
-    
+
+    # Hand off to the menu loop (Screen 5, Screens 6-7, etc.)
+    interactive_menu_loop(monsters, selected)
     
 if __name__ == "__main__":
     main()
