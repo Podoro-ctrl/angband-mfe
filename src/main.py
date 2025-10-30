@@ -5,6 +5,9 @@ from models import Monster, Blow
 from typing import List, Dict, Any
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "monster.txt"
+
 # Input: list of monsters
 # Output: prints a list of monster bases then returns that list
 def display_bases(monsters):
@@ -296,7 +299,7 @@ def interactive_menu_loop(monsters, selected):
         
 def main():
     # Load in the monsters from Angband's monster.txt file.
-    monsters = load_monsters("../data/monster.txt")
+    monsters = load_monsters(DATA_FILE)
     monsters = monsters[1:] # monsters[0] is the player prototype
     
     # Display the base types of monsters.
