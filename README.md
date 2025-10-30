@@ -1,75 +1,21 @@
-Team Statement
-Team Name: Team 20 | ???
+Installation:
 
-Team Goals:
+Download the monster-file-editor zip folder and un-zip the contents. In the src file, run the script main.py. 
 
-5 questions
-- What practices best protect the integrity & security of the project from external security threats?
-- How do teams of software engineers stitch their individual updates into a cohesive product when working on several local versions? 
-
-5 skills
-- Communication
-- Organization
-
-5 explanations
-- Configuration Management
-- Data Networking
-
-Team Members:
-1. Aditya Dhumal
-Email: addhumal@iu.edu
-Phone: 812-803-0716
-
-2. Antonion Lee
-Email: al47@iu.edu
-Phone: 317-771-9380
-
-3. Siang Lian
-Email: liansia@iu.edu
-Phone: 317-743-6041
-
-4. Jonah Longfield
-Email: jonlongf@iu.edu
-Phone: 219-776-2530
-
-Experience: B351, B355, B365, B455
-Year: Senior
-
-I am studying CS with minors in Informatics and Arabic. I hope to one day work in autonomous robotics or theme park engineering. Outside of school, I enjoy reading, going on hikes, and taking care of my two cats, Sheldon and Ajax.
-
-I would recommend James Cameron's Avatar. It's a beautiful movie and a great reminder to value the natural world. 
-
-My greatest strength is organization. I love planning and making schedules. On the flip side, I'd say my greatest weakness is that I struggle when I get behind on those schedules. If I don't feel organized, it's hard for me sit down and work on anything, so it becomes a bit of a roadblock to being productive.
-
-5. Ty Rimedio
-Email: trimedio@iu.edu
-Phone: 317-640-1148
-
-Team Experience:
-
-Programming languages: C, Java, Python, R, HTML/CSS
-Technologies: VSCode, IntelliJ
-Previous projects:
-
-Jonah Longfield | CSCI-B 455 | Fall 2024: This was a solo project in which I performed principal component analysis, k-Means, and Gaussian Mixture Model algorithms on the AT&T face dataset to determine distinguishing features; I then trained a naive Bayes classifier model to identify individuals from the dataset.
-
-Jonah Longfield | CSCI-B 351 | Fall 2024: I completed this project with two other students. We engineered three AI models (a multi-layer perceptron, convolutional neural network, and LeNet) and compared their performance on identification of the MNIST dataset.
-
-Team Communication Mechanism:
-
-How, when, and where will the team meet and with what frequency?
-We will meet 3 times a week. Two of the meetings will be in-person on Mondays and Wednesdays at 6:45pm, immediately following lecture. The third meeting will be on Zoom on Fridays at TBD.
-
-How will the team share information?
-We will communicate updates during our meetings. If anything urgent needs discussed or updated in between them, we will communicate over text via our group chat.
-
-How will the team know who is working on what?
-When starting an assignment, we will discuss a breakdown of responsibilities during one of our meetings. We will make adjustments as needed via text or during future meetings until the assignment is complete.
-
-Where will the team store information abut the team and the project?
-We will create a shared folder in Microsoft OneDrive.
-
-Team Decision Process:
-We will allow each team member the opportunity to discuss their stance, then determine the best course of action by a majority vote. The vote will happen during one of our meetings and the reasons for/against will be recorded, as well as the final breakdown (ex. 3-2, 4-1, 5-0).
-
-Team Contact: An external party may email any member of the team. Team members are expected to share any such emails with the rest of the team as soon as possible.
+Example Usage:
+To start the program, run ./main.py.
+You will be prompted to choose a monster base. 
+Ex: lich
+You will be prompted to choose a specific monster from that category. 
+Ex: Vecna, the Emperor Lich
+You will be prompted to select a field to edit. You can enter the field name or the associated number.
+Ex: 1
+You will be prompted to input a new value for that field.
+Ex: Vecna, The Super Evil Guy from Stranger Things
+You will be prompted to continue editing. If you would like to quit, you can type 'done' to exit the editor.
+Ex: done
+You will be prompted to edit, save, or quit. You can go back to the editor by typing "edit", you can exit without saving by typing "quit", or you can exit and save by typing "save".
+Ex: save
+If you choose to save, you will be prompted for a file path.
+Ex: my_monsters.txt
+Upon exiting the program, you can replace the angband monster.txt default file with your newly edited my_monsters.txt file to see the edits in-game.
