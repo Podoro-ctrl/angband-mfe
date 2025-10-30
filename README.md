@@ -19,3 +19,5 @@ Ex: save
 If you choose to save, you will be prompted for a file path.
 Ex: my_monsters.txt
 Upon exiting the program, you can replace the angband monster.txt default file with your newly edited my_monsters.txt file to see the edits in-game.
+
+For more info., please see man_page.txt.
