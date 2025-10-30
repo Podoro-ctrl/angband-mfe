@@ -112,12 +112,12 @@ Handles large lists and multi-monster sessions without lag
 | Build the functions necessary to load in all necessary data | Jonah           | 2 hrs            |
 | Build Screen 1 and necessary functions                      | Jonah           | 0.5 hrs          |
 | Build Screen 2 and necessary functions                      | Jonah           | 0.5 hrs          |
-| Build Screen 3 and necessary functions                      | Tony            | x hrs            |
-| Build Screen 4 and necessary functions                      | Tony            | x hrs            |
+| Build Screen 3 and necessary functions                      | Tony            | 1 hrs            |
+| Build Screen 4 and necessary functions                      | Tony            | 1 hrs            |
 | Build Screen 5 and necessary functions                      | Siang           | 1 hr             |
 | Build Screen 6 and necessary functions                      | Siang           | 0.5 hr           |
 | Build Screen 7 and necessary functions                      | Siang           | 0.5 hr           |
-| Build the functions necessary to store all necessary data   |                 | x hrs            |
+| Build the functions necessary to store all necessary data   | Tony            | 1 hrs            |
 | Build the main loop                                         | Jonah           | 0.5 hrs          |
 
 | Tasks (Testing)          | Team Member(s) | Time Estimation |
@@ -131,6 +131,6 @@ Handles large lists and multi-monster sessions without lag
 
 | Summary                                   | Time     |
 | ----------------------------------------- | -------- |
-| **Build Total**                           | x hrs    |
+| **Build Total**                           | 8.5 hrs  |
 | **Test Total**                            | 4.25 hrs |
-| **Total Estimated Time to Execute**       | x hrs    |
+| **Total Estimated Time to Execute**       | 12.75 hrs|
