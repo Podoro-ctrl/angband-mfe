@@ -11,8 +11,18 @@ For simplicity, the program just lists the ~50 basic monster bases. The display_
 Screen 2: We have again simplified the original design to list each monster within the chosen base. The function display_monsters() takes the user’s chosen base and the list of all monsters as input. It iterates through the list of monsters and, for each monster of the correct base, prints the monster name. The pick_monster() function takes the list of monsters as input and uses it to create a list of valid monster names. The user is prompted to choose one of the displayed names. If they choose an invalid name, they will be prompted to choose again.
 
 Screen 3: View the monster's information and select which field to edit. This screen will show the monster’s current information and prompt the user to select one of the shown fields to edit it. The names of the fields should line up with the prompt the user should use.
+The display_monster_info() function prints all of this information in a readable table. After displaying the data, it lists all editable fields, including the core fields and extra tags, and numbers them for ease of selection.
 
-Screen 4: Update the selected field. This screen should be similar to Screen 3 but include information on what kind of data the user can enter for the selected field.
+Screen 4: Screen 4 allows the user to modify the data displayed in Screen 3.
+Behavior by field type:
+Numeric fields (speed, exp, depth, rarity) : Prompt for integer input. 
+Hit points : Accepts dice notation (3d6+5) or integer values.
+Text fields (name, base, description) : Text input allowed for description. Empty input leaves the field unchanged.
+Flags (flags, flags_off) : Enter comma separated values.
+Blows (blows) : write in method:effect:dice format. Empty input clears all blows.
+Extra tags : User can enter raw lines to store in the monster object. 
+pick_field_to_edit() : Handles user selection of editable field
+update_field() : Handles the actual update process and input validation
 
 Screen 5: Tells the user that the changes they've made to a monster are now in memory, but not saved yet. Below, it gives them three options where they can choose to continue editing, save to file, or quit without saving.
 
