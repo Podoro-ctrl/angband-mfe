@@ -122,15 +122,15 @@ Handles large lists and multi-monster sessions without lag
 
 | Tasks (Testing)          | Team Member(s) | Time Estimation |
 | ------------------------- | --------------- | ---------------- |
-| Test data loading         | Ty              | x hrs            |
-| Test monster selection    | Ty              | x hrs            |
-| Test editing fields       | Ty              | x hrs            |
+| Test data loading         | Ty              | 1 hr             |
+| Test monster selection    | Ty              | 1.25 hrs         |
+| Test editing fields       | Ty              | 1 hr             |
 | Test saving process       | Ty              | 0.5 hrs          |
-| Test error handling       | Ty              | x hrs            |
-| Test main loop            | Ty              | x hrs            |
+| Test error handling       | Ty              | 0.5 hrs          |
+| Test main loop            | Ty              | N/A              |
 
-| Summary                                   | Time |
-| ----------------------------------------- | ----- |
-| **Build Total**                           | x hrs |
-| **Test Total**                            | x hrs |
-| **Total Estimated Time to Execute**       | x hrs |
+| Summary                                   | Time     |
+| ----------------------------------------- | -------- |
+| **Build Total**                           | x hrs    |
+| **Test Total**                            | 4.25 hrs |
+| **Total Estimated Time to Execute**       | x hrs    |
