@@ -296,7 +296,7 @@ def interactive_menu_loop(monsters, selected):
         
 def main():
     # Load in the monsters from Angband's monster.txt file.
-    monsters = load_monsters("monster.txt")
+    monsters = load_monsters("../data/monster.txt")
     monsters = monsters[1:] # monsters[0] is the player prototype
     
     # Display the base types of monsters.
