@@ -1,3 +1,11 @@
+Oct 29 2025 5:00PM
+Added the necessary functions to load data in a usable format.
+
+Oct 29 2025 9:00PM
+Screens 1 and 2 added.
+Successfully display each monster base, prompts the user to choose a base, and stores their first valid choice.
+Successfully displays each monster of that type, prompts the user to choose one, and stores their first valid choice.
+
 Oct 29 2025 01:AM  
 Screen 3 and 4 added with implementations.  
 Successfully was able to display the info for the selected monster.  

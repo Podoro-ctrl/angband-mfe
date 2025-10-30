@@ -20,10 +20,11 @@ def display_bases(monsters):
         
 def pick_base(bases):
     base = input("Please select a base: ")
-    if (base in bases): return base
+    if (base in bases): 
+        return base
     else: 
         print("Invalid entry. Please provide one of the names above.")
-        pick_base(bases)
+        return pick_base(bases)
 
 def display_monsters(base, monsters):
     print("Please select a specific monster to edit.")
@@ -39,10 +40,11 @@ def pick_monster(monsters):
     
     # Prompt the user to choose one.
     user_monster = input("Please select a monster: ")
-    if user_monster in names: return user_monster
+    if user_monster in names: 
+        return user_monster
     else: 
         print("Please choose a valid monster.")
-        pick_monster(monsters)
+        return pick_monster(monsters)
 
 #------screen 3------#
 def display_monster_info(monster: Monster) -> List[str]:
