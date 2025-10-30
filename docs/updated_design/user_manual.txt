@@ -1,0 +1,316 @@
+Monster File Editor (MFE) – User Manual
+Version: 1.0
+Devs: Team 20
+Date: October 29, 2025
+
+Overview : 
+MFE is a command line interface program designed to view, edit, and save monster data information.
+Users can :
+- Browse existing monster files
+- View monster attributes
+- Edit monster attributes
+- Save changes to monster files
+
+Installation : 
+Prerequisites:
+Python 3.8 or higher installed.
+monster.txt file located in the working directory.
+
+Setup:
+Clone the repository from GitHub.
+
+Running the Program:
+python main.py
+
+Program Workflow : 
+Screen 1 : Display Monster Bases
+    User Action : Type the category of the monster provided by the program
+Screen 2 : Select Monster
+    User Action : Type the name of the monster they wish to view and edit
+Screen 3: Display Monster Information
+Displays detailed monster info:
+Core fields: name, base, speed, hit_points, exp, depth, rarity, description
+Blows: Each attack with method:effect:dice
+Flags: flags and flags_off
+Extra tags: Custom parsed lines from the file
+Editable fields are listed for editing.
+Screen 4 : Edit Monster Information 
+Prompts the user to select a field to edit:
+Enter field number or name.
+Type done to finish editing.
+
+Field types:
+Integers: speed, exp, depth, rarity → input must be numeric.
+HP string: hit_points → input can be in dice notation (e.g., 3d6+5) or integer.
+Text: name, base, description
+Flags: flags, flags_off → comma separated, case insensitive.
+Updating flags:
+UNIQUE, EVIL, IM_FIRE
+Blows: comma separated method:effect:dice entries.
+Extra tags: raw strings stored as is.
+
+Screen 5: Continue / Save Menu
+After editing a monster, the program presents options:
+Edit another monster
+Save changes
+Quit without saving
+Selecting Save writes all changes to the monster file.
+Selecting Quit exits without saving.
+
+Example Workflow : 
+python main.py 
+Welcome to the Monster File Editor! To continue, please choose a monster base.
+townsfolk
+feline
+canine
+humanoid
+mold
+mushroom
+centipede
+icky thing
+rodent
+snake
+kobold
+worm
+eye
+reptile
+ant
+bat
+person
+jelly
+hybrid
+yeek
+spider
+bird
+ghost
+insect
+naga
+creeping coins
+skeleton
+dragon fly
+orc
+zombie
+minor demon
+yeti
+dragon
+quadruped
+tree
+elemental
+killer beetle
+ogre
+golem
+lurker
+zephyr hound
+xorn
+troll
+hydra
+mimic
+quylthulg
+vortex
+wraith
+giant
+vampire
+ainu
+lich
+major demon
+ancient dragon
+Morgoth
+Please select a base: ogre
+Please select a specific monster to edit.
+ogre
+black ogre
+cave ogre
+ogre shaman
+ogre chieftain
+ogre mage
+Lokkak, the Ogre Chieftain
+Please select a monster: black ogre
+
+========================================
+Selected Monster: black ogre
+----------------------------------------
+name        : black ogre
+base        : ogre
+speed       : 110
+hit_points  : None
+hp_avg      : None
+exp         : None
+depth       : 15
+rarity      : 2
+description : A massive orc-like figure with black skin and powerful arms.
+
+blows:
+  1. HIT:HURT:2d8
+  2. HIT:HURT:2d8
+
+flags      : DROP_40, RAND_25
+flags_off  : None
+
+[extra tags parsed from file]
+  armor-class: armor-class:49
+  color: color:D
+  experience: experience:75
+  friends: friends:100:3d4:Same
+  hearing: hearing:20
+  hit-points: hit-points:100
+  sleepiness: sleepiness:50
+  smell: smell:20
+========================================
+
+Editable fields:
+  1. name
+  2. base
+  3. speed
+  4. hit_points
+  5. exp
+  6. depth
+  7. rarity
+  8. description
+  9. flags
+  10. flags_off
+  11. blows
+  12. armor-class
+  13. color
+  14. experience
+  15. friends
+  16. hearing
+  17. hit-points
+  18. sleepiness
+  19. smell
+
+Select a field to edit (number or name), or type 'done' to exit editing: 3
+
+--- Editing 'speed' for black ogre ---
+Enter integer value for speed (current: 110): 50
+speed updated to 50.
+--- Edit complete ---
+
+
+========================================
+Selected Monster: black ogre
+----------------------------------------
+name        : black ogre
+base        : ogre
+speed       : 50
+hit_points  : None
+hp_avg      : None
+exp         : None
+depth       : 15
+rarity      : 2
+description : A massive orc-like figure with black skin and powerful arms.
+
+blows:
+  1. HIT:HURT:2d8
+  2. HIT:HURT:2d8
+
+flags      : DROP_40, RAND_25
+flags_off  : None
+
+[extra tags parsed from file]
+  armor-class: armor-class:49
+  color: color:D
+  experience: experience:75
+  friends: friends:100:3d4:Same
+  hearing: hearing:20
+  hit-points: hit-points:100
+  sleepiness: sleepiness:50
+  smell: smell:20
+========================================
+
+Editable fields:
+  1. name
+  2. base
+  3. speed
+  4. hit_points
+  5. exp
+  6. depth
+  7. rarity
+  8. description
+  9. flags
+  10. flags_off
+  11. blows
+  12. armor-class
+  13. color
+  14. experience
+  15. friends
+  16. hearing
+  17. hit-points
+  18. sleepiness
+  19. smell
+
+Select a field to edit (number or name), or type 'done' to exit editing: 11
+
+--- Editing 'blows' for black ogre ---
+Enter blows as comma-separated method:effect:dice entries.
+Examples: CLAW:HURT:2d4, BITE:POISON:1d6, TOUCH:PARALYZE
+New blows: CLAW:HURT:4d20
+Blows updated (1 entries).
+--- Edit complete ---
+
+
+========================================
+Selected Monster: black ogre
+----------------------------------------
+name        : black ogre
+base        : ogre
+speed       : 50
+hit_points  : None
+hp_avg      : None
+exp         : None
+depth       : 15
+rarity      : 2
+description : A massive orc-like figure with black skin and powerful arms.
+
+blows:
+  1. CLAW:HURT:4d20
+
+flags      : DROP_40, RAND_25
+flags_off  : None
+
+[extra tags parsed from file]
+  armor-class: armor-class:49
+  color: color:D
+  experience: experience:75
+  friends: friends:100:3d4:Same
+  hearing: hearing:20
+  hit-points: hit-points:100
+  sleepiness: sleepiness:50
+  smell: smell:20
+========================================
+
+Editable fields:
+  1. name
+  2. base
+  3. speed
+  4. hit_points
+  5. exp
+  6. depth
+  7. rarity
+  8. description
+  9. flags
+  10. flags_off
+  11. blows
+  12. armor-class
+  13. color
+  14. experience
+  15. friends
+  16. hearing
+  17. hit-points
+  18. sleepiness
+  19. smell
+
+Select a field to edit (number or name), or type 'done' to exit editing: done
+Exiting edit mode for this monster.
+Finished editing session for: black ogre
+
+========================================
+Edits are in memory, not saved yet.
+You edited: black ogre
+----------------------------------------
+Type one of:
+  edit  -> edit another monster
+  save  -> write all edits to a file
+  quit  -> exit WITHOUT saving
+========================================
+Choice (edit/save/quit): quit
+Exiting without saving.
