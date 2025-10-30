@@ -5,7 +5,10 @@ The most significant change to our original design was the simplification of the
 
 2. Estimation Accuracy: Analyze your actual time spent vs. your estimates from Part 1. Which task had the biggest discrepancy? What does this tell you about the difficulty of estimating software tasks?
 
-xxx
+The estimated amount of time to build Screens 1-3 was the largest discrepancy, although our actual time spent was generally below what we had estimated. During our interview for a previous assignment we discussed how we had predicted a much lower time than what would likely be needed, largely due to our failure to factor in time for testing. Although we did factor in time for testing on this assignment, we overestimated the complexity of the program, likely stemming from a misunderstanding of monster.txt and how we could use Python to manipulate the data in that file. 
+
+Our final product took about a third of the time originally estimated. It is difficult to estimate software tasks because you don't really know what problems you'll run into until you run into them. In this instance, we had overestimated the complexity of the program, so we imagined larger issues than were actually present, leading to the overestimation of time necessary for completion.
+
 
 3. Test Plan Effectiveness: Did your original test plan successfully find bugs? Describe one bug you found during implementation that your original test plan did not account for.
 
