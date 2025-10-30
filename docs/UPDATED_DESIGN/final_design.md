@@ -117,20 +117,20 @@ Handles large lists and multi-monster sessions without lag
 | Build Screen 5 and necessary functions                      | Siang           | 1 hr             |
 | Build Screen 6 and necessary functions                      | Siang           | 0.5 hr           |
 | Build Screen 7 and necessary functions                      | Siang           | 0.5 hr           |
-| Build the functions necessary to store all necessary data   | Ty              | x hrs            |
+| Build the functions necessary to store all necessary data   |                 | x hrs            |
 | Build the main loop                                         | Jonah           | 0.5 hrs          |
 
 | Tasks (Testing)          | Team Member(s) | Time Estimation |
 | ------------------------- | --------------- | ---------------- |
-| Test data loading         | Tony            | x hrs            |
-| Test monster selection    | Tony            | x hrs            |
-| Test editing fields       | Jonah           | x hrs            |
-| Test saving process       | Siang           | 0.5 hrs          |
+| Test data loading         | Ty              | x hrs            |
+| Test monster selection    | Ty              | x hrs            |
+| Test editing fields       | Ty              | x hrs            |
+| Test saving process       | Ty              | 0.5 hrs          |
 | Test error handling       | Ty              | x hrs            |
 | Test main loop            | Ty              | x hrs            |
 
 | Summary                                   | Time |
 | ----------------------------------------- | ----- |
-| **Build Total**                           | 21 hrs |
-| **Test Total**                            | 14 hrs |
-| **Total Estimated Time to Execute**       | 35 hrs |
+| **Build Total**                           | x hrs |
+| **Test Total**                            | x hrs |
+| **Total Estimated Time to Execute**       | x hrs |
